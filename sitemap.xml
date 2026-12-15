@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yutomukoyama-eng.github.io/moving-cost-tool/</loc>
+    <loc>https://yutomukouyama-eng.github.io/moving-cost-tool/</loc>
+  </url>
+  <url>
+    <loc>https://yutomukouyama-eng.github.io/moving-cost-tool/about.html</loc>
+  </url>
+  <url>
+    <loc>https://yutomukouyama-eng.github.io/moving-cost-tool/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://yutomukouyama-eng.github.io/moving-cost-tool/contact.html</loc>
   </url>
 </urlset>
